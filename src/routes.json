@@ -1,0 +1,578 @@
+{
+  "about": {
+    "title": "Company profile | TECHAVEN GROUP",
+    "desc": "We help growing businesses attract customers and manage the work that follows. Our remote team brings website development, advertising and software into one project plan.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "advertising": {
+    "title": "Digital advertising | TECHAVEN GROUP",
+    "desc": "Reach buyers on Google, Facebook and Instagram and track qualified enquiries.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "advisory": {
+    "title": "Technology advisory | TECHAVEN GROUP",
+    "desc": "Plan a digital investment, review existing tools or arrange training.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "ai": {
+    "title": "AI integration | TECHAVEN GROUP",
+    "desc": "Answer frequent questions using your approved business information.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "analytics": {
+    "title": "Business intelligence | TECHAVEN GROUP",
+    "desc": "Identify the numbers that matter for bookings, sales and operations.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "audit": {
+    "title": "Website assessment | TECHAVEN GROUP",
+    "desc": "Tick each task you can complete. This checklist runs in your browser.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "automation": {
+    "title": "Business automation | TECHAVEN GROUP",
+    "desc": "Route new enquiries, prepare quotes and keep your team informed.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "billing-demo": {
+    "title": "Billing demonstration | TECHAVEN GROUP",
+    "desc": "Try the Executive package for Cape Studio. Changes stay on this page and never affect the live ledger.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "builder": {
+    "title": "Custom project estimator | TECHAVEN GROUP",
+    "desc": "Choose a starting point, then tap the features you need. Your estimate updates instantly.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js",
+      "estimate.js"
+    ]
+  },
+  "care": {
+    "title": "Website maintenance | TECHAVEN GROUP",
+    "desc": "Keep your site updated with backup checks and a plain-language report.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "case": {
+    "title": "Campaign example | TECHAVEN GROUP",
+    "desc": "A fictional electrician spends R3,000 and receives 30 enquiries. Several are outside the service area. See how the cost changes when only suitable jobs count.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "commerce-pro": {
+    "title": "Commerce Pro | TECHAVEN GROUP",
+    "desc": "Online retail · From R49,900 · 5–7 weeks",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "construction": {
+    "title": "Construction | TECHAVEN GROUP",
+    "desc": "Collect the suburb, build type and budget before booking a site visit.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "consultation": {
+    "title": "Consultation | TECHAVEN GROUP",
+    "desc": "Request a 30-minute consultation. Our team will contact you to confirm a time.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "consulting": {
+    "title": "Technology consulting | TECHAVEN GROUP",
+    "desc": "Decide which systems to keep, replace or connect.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "contact": {
+    "title": "Contact | TECHAVEN GROUP",
+    "desc": "Remote consultations across South Africa. Send us a brief or speak to us directly on WhatsApp.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "demo": {
+    "title": "Contractor demo | TECHAVEN GROUP",
+    "desc": "Kitchen and bathroom renovations in Cape Town. Estimate your project before arranging a site visit.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "ecommerce": {
+    "title": "E-commerce | TECHAVEN GROUP",
+    "desc": "Take customers from product discovery to a confirmed order.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "engineering": {
+    "title": "Software engineering | TECHAVEN GROUP",
+    "desc": "Build a customer portal, staff application or mobile product around one business process.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "executive": {
+    "title": "Executive | TECHAVEN GROUP",
+    "desc": "Corporate presence · From R24,900 · 3–4 weeks",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "experiences": {
+    "title": "Digital experiences | TECHAVEN GROUP",
+    "desc": "Give customers an easy way to discover, compare and purchase your services.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "finance": {
+    "title": "Finance | TECHAVEN GROUP",
+    "desc": "Help prospective clients find the right financial service and arrange a consultation.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "google": {
+    "title": "Google Ads | TECHAVEN GROUP",
+    "desc": "Reach people searching for your service in the areas you cover.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "growth-services": {
+    "title": "Digital growth | TECHAVEN GROUP",
+    "desc": "Connect paid traffic to qualified enquiries and completed sales.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "growth": {
+    "title": "Growth+ | TECHAVEN GROUP",
+    "desc": "Customer acquisition · From R39,900 · 4–6 weeks",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "index": {
+    "title": "Websites, advertising and software in South Africa | TECHAVEN GROUP",
+    "desc": "We design websites, develop software and connect the systems your team uses to win and deliver work.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "industries": {
+    "title": "Industries | TECHAVEN GROUP",
+    "desc": "Explore how a website, campaign or internal tool could support the way your business works in South Africa.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "intelligence": {
+    "title": "AI & business intelligence | TECHAVEN GROUP",
+    "desc": "Connect everyday tools and bring decisions into one report.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "invoice-campaign": {
+    "title": "Campaign progress | Sample invoice | TECHAVEN GROUP",
+    "desc": "Use the invoice number as your bank reference.",
+    "css": [
+      "style.css",
+      "billing.css"
+    ],
+    "scripts": [
+      "app.js",
+      "billing.js"
+    ]
+  },
+  "invoice-store": {
+    "title": "Online store | Sample invoice | TECHAVEN GROUP",
+    "desc": "Settled by EFT · 18 Dec 2026. The balance has been cleared in this example.",
+    "css": [
+      "style.css",
+      "billing.css"
+    ],
+    "scripts": [
+      "app.js",
+      "billing.js"
+    ]
+  },
+  "invoice-website": {
+    "title": "Website deposit | Sample invoice | TECHAVEN GROUP",
+    "desc": "Use the invoice number as your bank reference.",
+    "css": [
+      "style.css",
+      "billing.css"
+    ],
+    "scripts": [
+      "app.js",
+      "billing.js"
+    ]
+  },
+  "invoices": {
+    "title": "Sample invoices | TECHAVEN GROUP",
+    "desc": "Explore three fictional invoices. Review milestone charges, compare EFT and card payment previews, or save a sample as a PDF.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "logistics": {
+    "title": "Logistics | TECHAVEN GROUP",
+    "desc": "Give dispatchers one view of active deliveries.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "meta": {
+    "title": "Facebook & Instagram Ads | TECHAVEN GROUP",
+    "desc": "Show nearby customers what your team can deliver.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "mobile": {
+    "title": "Mobile app development | TECHAVEN GROUP",
+    "desc": "Map your core user journey and evaluate a browser-based app against native Android and iOS options.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "pricing": {
+    "title": "Pricing | TECHAVEN GROUP",
+    "desc": "Compare complete projects or choose an individual service. All rates are in South African rand. We confirm scope, taxes and total cost before work starts.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js",
+      "fx.js?v=18"
+    ]
+  },
+  "privacy": {
+    "title": "Privacy notice | TECHAVEN GROUP",
+    "desc": "The quote builder and demonstrations run in your browser.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "products": {
+    "title": "Products | TECHAVEN GROUP",
+    "desc": "Prepare a quotation, invoice a milestone and track the outstanding balance. Explore the workflow with fictional data.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "professional": {
+    "title": "Professional services | TECHAVEN GROUP",
+    "desc": "Turn general enquiries into structured client intake.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "profile": {
+    "title": "TECHAVEN GROUP | Company profile",
+    "desc": "TECHAVEN GROUP | Company profile",
+    "css": [
+      "profile.css"
+    ],
+    "scripts": []
+  },
+  "property": {
+    "title": "Real estate | TECHAVEN GROUP",
+    "desc": "Keep property enquiries attached to the right listing and agent.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "quote": {
+    "title": "Get a quote | TECHAVEN GROUP",
+    "desc": "Select a package to see its starting price. Review your brief before sending it on WhatsApp. This page does not send your details automatically.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "resources": {
+    "title": "Resources | TECHAVEN GROUP",
+    "desc": "Check your website, compare quotes and prepare for launch.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "software": {
+    "title": "Custom software | TECHAVEN GROUP",
+    "desc": "Give staff and customers a shared place to manage jobs, stock and requests.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "solar": {
+    "title": "Solar & electrical | TECHAVEN GROUP",
+    "desc": "Separate urgent repairs from planned installations.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "solutions": {
+    "title": "Solutions | TECHAVEN GROUP",
+    "desc": "Choose a discipline or combine specialist services in a premium package.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "stores": {
+    "title": "E-commerce | TECHAVEN GROUP",
+    "desc": "Take orders online with a catalogue, secure checkout and stock tracking.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "terms": {
+    "title": "Terms | TECHAVEN GROUP",
+    "desc": "The written proposal confirms your project scope and takes precedence over website estimates.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "tourism": {
+    "title": "Tourism & hospitality | TECHAVEN GROUP",
+    "desc": "Make direct booking enquiries easier on mobile.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "tracker": {
+    "title": "Lead tracker | TECHAVEN GROUP",
+    "desc": "Select the next stage for each sample enquiry. Changes last until you refresh.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "training": {
+    "title": "Team training | TECHAVEN GROUP",
+    "desc": "Plan a practical workshop for the people using your new tools.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "transformation": {
+    "title": "Digital Transformation | TECHAVEN GROUP",
+    "desc": "Connected operations · From R89,900 · 8–12 weeks",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "websites": {
+    "title": "Website development | TECHAVEN GROUP",
+    "desc": "Turn mobile visits into quote requests with a fast, editable website.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "work": {
+    "title": "Our work | TECHAVEN GROUP",
+    "desc": "An online store for digital gift cards and subscriptions with instant delivery.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "studies": {
+    "title": "Live case studies | TECHAVEN GROUP",
+    "desc": "Live case studies for online retail and service businesses.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "guides": {
+    "title": "Project planning guides | TECHAVEN GROUP",
+    "desc": "Project planning guides for online retail and service businesses.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  },
+  "systems": {
+    "title": "Business Systems | TECHAVEN GROUP",
+    "desc": "Try sales, inventory and booking demos and compare ten custom business systems in rand.",
+    "css": [
+      "style.css"
+    ],
+    "scripts": [
+      "app.js"
+    ]
+  }
+}

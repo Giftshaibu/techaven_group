@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 610">
+<defs>
+<linearGradient id="rim"><stop stop-color="#047bda"/><stop offset=".08" stop-color="#91fbff"/><stop offset=".13" stop-color="#1263b4"/><stop offset=".46" stop-color="#00285e"/><stop offset=".5" stop-color="#52eaff"/><stop offset=".54" stop-color="#0864cc"/><stop offset=".87" stop-color="#003382"/><stop offset="1" stop-color="#57f6ff"/></linearGradient>
+<linearGradient id="glass" x2=".85" y2=".85"><stop stop-color="#95faff"/><stop offset=".23" stop-color="#1078dc" stop-opacity=".8"/><stop offset=".55" stop-color="#072265" stop-opacity=".94"/><stop offset="1" stop-color="#0995ec"/></linearGradient>
+<linearGradient id="logo" x2="1" y2="1"><stop stop-color="white"/><stop offset=".48" stop-color="#b5fbff"/><stop offset="1" stop-color="#14bfff"/></linearGradient>
+<filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="10"/></filter>
+<pattern id="grid" width="72" height="42" patternUnits="userSpaceOnUse"><path d="M0 0L72 42M0 42L72 0" stroke="#338eff" opacity=".22" fill="none"/></pattern>
+<radialGradient id="fade"><stop stop-color="white"/><stop offset="1"/></radialGradient><mask id="m"><rect width="700" height="610" fill="url(#fade)"/></mask>
+<path id="tile" d="M136 182L323 73Q350 58 377 73L564 182Q592 198 564 214L377 323Q350 338 323 323L136 214Q108 198 136 182Z"/>
+<g id="unit"><use href="#tile" fill="#008cff" filter="url(#blur)" transform="translate(0 18)"/><path d="M122 198V222Q122 231 136 238L323 347Q350 362 377 347L564 238Q578 231 578 222V198L350 290Z" fill="url(#rim)" stroke="#47dfff"/>
+<use href="#tile" fill="url(#glass)" stroke="#91faff" stroke-width="2"/><use href="#tile" fill="none" stroke="#75eaff" opacity=".55" transform="translate(17.5 10) scale(.95)"/></g>
+</defs>
+<g mask="url(#m)"><rect width="700" height="610" fill="url(#grid)"/><path d="M0 483L173 381V341M700 480L526 380V294M0 90L196 204M700 88L500 205M32 564L216 458M672 566L478 454" stroke="#078aff" stroke-width="2" fill="none"/></g>
+<use href="#unit" y="181"/><use href="#tile" y="149" fill="#09ceff" filter="url(#blur)"/><use href="#unit" y="96"/><use href="#tile" y="62" fill="#00baff" filter="url(#blur)"/><use href="#unit" y="7"/>
+<g transform="matrix(1 .58 -1 .58 350 125)"><path id="t" d="M0 0H140L116 29H-24ZM42 39H78V136L42 159ZM87 39H114L87 70Z" fill="url(#logo)"/><use href="#t" filter="url(#blur)" opacity=".6"/></g>
+<circle cx="92" cy="144" r="9" filter="url(#blur)" fill="#00cfff"/><circle cx="92" cy="144" r="3" fill="#91ffff"/><circle cx="605" cy="143" r="9" filter="url(#blur)" fill="#00cfff"/><circle cx="605" cy="143" r="3" fill="#91ffff"/><circle cx="100" cy="425" r="9" filter="url(#blur)" fill="#00cfff"/><circle cx="100" cy="425" r="3" fill="#91ffff"/><circle cx="597" cy="420" r="9" filter="url(#blur)" fill="#00cfff"/><circle cx="597" cy="420" r="3" fill="#91ffff"/><circle cx="350" cy="555" r="9" filter="url(#blur)" fill="#00cfff"/><circle cx="350" cy="555" r="3" fill="#91ffff"/><circle cx="492" cy="61" r="9" filter="url(#blur)" fill="#00cfff"/><circle cx="492" cy="61" r="3" fill="#91ffff"/><circle cx="185" cy="86" r="9" filter="url(#blur)" fill="#00cfff"/><circle cx="185" cy="86" r="3" fill="#91ffff"/></svg>

@@ -1,0 +1,494 @@
+[
+  [
+    "Websites",
+    "Landing page",
+    2900,
+    "One focused page with a single offer, enquiry form and mobile layout."
+  ],
+  [
+    "Websites",
+    "Startup",
+    4500,
+    "Three pages, a contact form and WhatsApp link. One revision round."
+  ],
+  [
+    "Websites",
+    "Essential",
+    6900,
+    "Five editable pages, mobile layouts, basic SEO, Analytics, WhatsApp, a quote form and two revision rounds."
+  ],
+  [
+    "Websites",
+    "Business",
+    11900,
+    "Up to ten pages, Essential features, keyword planning, blog, structured data, training and three revision rounds."
+  ],
+  [
+    "Stores",
+    "Online retail",
+    19900,
+    "Up to ten pages, 20 simple products, one gateway, one delivery rule, inventory, order emails, checkout testing and training."
+  ],
+  [
+    "Ads",
+    "Google Ads setup",
+    3500,
+    "One Search campaign, one region, keywords, exclusions, ad copy and one conversion event."
+  ],
+  [
+    "Ads",
+    "Meta Ads setup",
+    3500,
+    "One Facebook and Instagram campaign with audience setup and two ads using supplied assets."
+  ],
+  [
+    "Ads",
+    "Google Search launch",
+    4900,
+    "Search setup plus two optimisation reviews over 30 days and a performance report."
+  ],
+  [
+    "Ads",
+    "Meta launch",
+    4900,
+    "Meta setup with two reviews across 30 days and a report on leads and spend."
+  ],
+  [
+    "Automation",
+    "Enquiry automation",
+    6900,
+    "Connect a form to a shared tracker and email. Includes duplicate checks, alerts and training."
+  ],
+  [
+    "Automation",
+    "AI support assistant",
+    9900,
+    "A website assistant using approved FAQs, a human fallback and test questions. Usage billed separately."
+  ],
+  [
+    "Software",
+    "Customer management",
+    14900,
+    "A simple contact database with lead stages, notes and export. One team and one permission level."
+  ],
+  [
+    "Software",
+    "Inventory system",
+    19900,
+    "One location, stock movements, item list and low-stock report."
+  ],
+  [
+    "Software",
+    "Custom web app",
+    24900,
+    "A scoped first release for one business workflow, with sign-in, dashboard and records."
+  ],
+  [
+    "Care",
+    "Website care",
+    599,
+    "Monthly updates, backup checks and a maintenance summary for one compatible site. Subject to technical review and availability."
+  ],
+  [
+    "Bundles",
+    "Customer acquisition",
+    11500,
+    "Essential website plus a Google Search launch with 30 days of optimisation."
+  ],
+  [
+    "Bundles",
+    "Automated business",
+    17900,
+    "Business website with automated enquiry routing, a tracker and email alerts."
+  ],
+  [
+    "Bundles",
+    "Digital Business Pro",
+    24900,
+    "Business website, one Search launch and a shared lead tracker with email routing."
+  ],
+  [
+    "Bundles",
+    "Operations starter",
+    39900,
+    "Business website, one internal dashboard and one automated workflow. Final scope agreed after discovery."
+  ],
+  [
+    "Ads",
+    "Campaign audit",
+    1500,
+    "Review one ad account and receive prioritised recommendations."
+  ],
+  [
+    "Ads",
+    "Campaign and landing page",
+    7500,
+    "One focused page with a single-platform campaign launch and conversion tracking."
+  ],
+  [
+    "Ads",
+    "Google and Meta launch",
+    8900,
+    "Two campaigns with shared reporting and 30 days of reviews."
+  ],
+  [
+    "Ads",
+    "Lead generation funnel",
+    12900,
+    "Landing page, one campaign, lead capture, email follow-up and outcome reporting."
+  ],
+  [
+    "Automation",
+    "Quotation system",
+    8900,
+    "Generate a quote from an approved rate table."
+  ],
+  [
+    "Automation",
+    "WhatsApp integration",
+    7500,
+    "Route a customer request into one existing workflow."
+  ],
+  [
+    "Software",
+    "Reporting dashboard",
+    9900,
+    "Visualise one clean data source with agreed metrics."
+  ],
+  [
+    "Software",
+    "Booking system",
+    12900,
+    "Manage slots and confirmations for a single calendar."
+  ],
+  [
+    "Software",
+    "Customer portal",
+    19900,
+    "Let clients sign in and track requests."
+  ],
+  [
+    "Software",
+    "Employee management",
+    19900,
+    "Staff directory and a basic leave request workflow."
+  ],
+  [
+    "Software",
+    "Logistics system",
+    34900,
+    "Manage dispatch, job status and delivery records."
+  ],
+  [
+    "Software",
+    "SaaS MVP",
+    39900,
+    "Test a product idea with an agreed core feature set."
+  ],
+  [
+    "Extras",
+    "Website redesign",
+    4900,
+    "Quoted after reviewing your existing content and accounts."
+  ],
+  [
+    "Extras",
+    "Extra page",
+    750,
+    "Quoted after reviewing your existing content and accounts."
+  ],
+  [
+    "Extras",
+    "Company profile",
+    1500,
+    "Quoted after reviewing your existing content and accounts."
+  ],
+  [
+    "Extras",
+    "Email setup",
+    650,
+    "Quoted after reviewing your existing content and accounts."
+  ],
+  [
+    "Extras",
+    "Booking integration",
+    3500,
+    "Quoted after reviewing your existing content and accounts."
+  ],
+  [
+    "Extras",
+    "Speed improvements",
+    2500,
+    "Quoted after reviewing your existing content and accounts."
+  ],
+  [
+    "Extras",
+    "Website migration",
+    1200,
+    "Quoted after reviewing your existing content and accounts."
+  ],
+  [
+    "Extras",
+    "Google Business Profile assistance",
+    950,
+    "Quoted after reviewing your existing content and accounts."
+  ],
+  [
+    "Premium",
+    "Executive",
+    24900,
+    "Up to 15 pages, custom layouts, brand refinement, company profile, analytics, technical SEO and 60 days of defect support."
+  ],
+  [
+    "Premium",
+    "Growth+",
+    39900,
+    "Executive website, campaign landing page, Google and Meta launch, lead tracking, email follow-up and 30 days of campaign management."
+  ],
+  [
+    "Premium",
+    "Commerce Pro",
+    49900,
+    "Up to 150 supplied products, one payment gateway, inventory, delivery integration, recovery emails, sales reporting and staff training."
+  ],
+  [
+    "Premium",
+    "Digital Transformation",
+    89900,
+    "Corporate website, one internal workflow, client portal, invoicing, gateway integration, dashboard, staff training and 90 days of defect support."
+  ],
+  [
+    "Strategy",
+    "Website assessment",
+    1500,
+    "Prioritised findings for one public website and a review call."
+  ],
+  [
+    "Strategy",
+    "Digital strategy consultation",
+    2500,
+    "A planning workshop covering audience, goals and next steps."
+  ],
+  [
+    "Strategy",
+    "Competitor analysis",
+    3500,
+    "Compare three competitors and identify gaps in the enquiry journey."
+  ],
+  [
+    "Strategy",
+    "Website architecture",
+    4500,
+    "Page inventory, sitemap and primary navigation plan."
+  ],
+  [
+    "Strategy",
+    "Transformation roadmap",
+    12500,
+    "Map existing tools and order the changes by cost and business impact."
+  ],
+  [
+    "Strategy",
+    "Software specification",
+    7500,
+    "Define roles, screens, integrations and acceptance tests."
+  ],
+  [
+    "Strategy",
+    "Technology advisory · one hour",
+    1250,
+    "One hour of technology advice and a written action list."
+  ],
+  [
+    "Design",
+    "Landing page design",
+    2500,
+    "One campaign page design for mobile and desktop. Design only."
+  ],
+  [
+    "Design",
+    "Website wireframes",
+    3500,
+    "Low-fidelity layouts for up to five key pages."
+  ],
+  [
+    "Design",
+    "Interactive Figma prototype",
+    6500,
+    "One clickable customer journey for approval before development."
+  ],
+  [
+    "Design",
+    "Corporate website UI",
+    9500,
+    "Visual designs for five reusable page types. Build excluded."
+  ],
+  [
+    "Design",
+    "Mobile app UI and UX",
+    12500,
+    "A primary app flow and up to eight screens. Design only."
+  ],
+  [
+    "Design",
+    "Dashboard design",
+    9900,
+    "Layout and interaction design for a dashboard and drill-down view."
+  ],
+  [
+    "Design",
+    "Design system",
+    15000,
+    "Typography, colour, controls and a reusable component library."
+  ],
+  [
+    "Design",
+    "Product design",
+    24900,
+    "Discovery, key flows, interface design and prototype for one product."
+  ],
+  [
+    "Platforms",
+    "WordPress website",
+    8900,
+    "A five-page editable site with a lead form and staff walkthrough."
+  ],
+  [
+    "Platforms",
+    "Shopify store",
+    14900,
+    "Theme-based store with ten supplied products and one payment provider."
+  ],
+  [
+    "Platforms",
+    "WooCommerce store",
+    12900,
+    "WordPress shop with ten products and a tested checkout."
+  ],
+  [
+    "Platforms",
+    "Webflow website",
+    14900,
+    "Five responsive pages and a CMS collection."
+  ],
+  [
+    "Platforms",
+    "Custom React website",
+    19900,
+    "A tailored front end with reusable components and one enquiry flow."
+  ],
+  [
+    "Platforms",
+    "Headless CMS",
+    29900,
+    "A separate content backend with one website and editorial workflow."
+  ],
+  [
+    "Platforms",
+    "Multilingual website",
+    24900,
+    "Five core pages in two client-supplied languages."
+  ],
+  [
+    "Platforms",
+    "Enterprise corporate site",
+    49900,
+    "Multi-department site with publishing roles and structured content."
+  ],
+  [
+    "Platforms",
+    "Custom marketplace",
+    69900,
+    "First release with seller listings, search and buyer enquiries."
+  ],
+  [
+    "Platforms",
+    "Subscription platform",
+    59900,
+    "Member accounts, one subscription plan and billing integration."
+  ],
+  [
+    "Optimisation",
+    "Technical SEO audit",
+    3500,
+    "Indexing, crawl paths, metadata and remediation plan."
+  ],
+  [
+    "Optimisation",
+    "Accessibility assessment",
+    4500,
+    "Keyboard, contrast and form review across key templates."
+  ],
+  [
+    "Optimisation",
+    "Conversion audit",
+    5500,
+    "Review one funnel and prioritise points where visitors leave."
+  ],
+  [
+    "Optimisation",
+    "Analytics setup",
+    2500,
+    "Configure and verify events for one conversion journey."
+  ],
+  [
+    "Optimisation",
+    "Usability assessment",
+    3500,
+    "Review key customer tasks across mobile and desktop."
+  ],
+  [
+    "Optimisation",
+    "A/B test setup",
+    6500,
+    "Two variants of one page and measurement configuration."
+  ],
+  [
+    "Optimisation",
+    "Quality assurance",
+    4900,
+    "Test agreed browser, device and form scenarios with a defect report."
+  ],
+  [
+    "Premium",
+    "Enterprise",
+    149900,
+    "Discovery and a first implementation phase for a multi-branch or integrated operation."
+  ],
+  [
+    "Advanced",
+    "Business Advanced",
+    19900,
+    "Business plus competitor review, sitemap workshop and an extra design review."
+  ],
+  [
+    "Advanced",
+    "Executive Advanced",
+    39900,
+    "Executive plus a clickable prototype and reusable brand components."
+  ],
+  [
+    "Advanced",
+    "Growth+ Advanced",
+    59900,
+    "Growth+ plus a second funnel, CRM routing and an experiment plan."
+  ],
+  [
+    "Advanced",
+    "Commerce Pro Advanced",
+    79900,
+    "Commerce Pro plus a stock connector and catalogue migration plan."
+  ],
+  [
+    "Advanced",
+    "Digital Transformation Advanced",
+    149900,
+    "Digital Transformation plus role-based approvals and a second integration."
+  ],
+  [
+    "Advanced",
+    "Enterprise Advanced",
+    249900,
+    "Enterprise plus phased migration, multi-branch permissions and acceptance workshops."
+  ]
+]

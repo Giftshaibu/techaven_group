@@ -1,0 +1,6 @@
+import React,{useState} from 'react'
+import {Headline} from '../UI'
+import c from '../../catalog.json'
+const rate=i=><a className="quiet" href={'builder.html?base='+i}>{c[i][1]} · R{c[i][2].toLocaleString('en-US')} ↗</a>
+export default function Page(){const [active,set]=useState(0)
+return <div className="wrap studio"><Headline>Project planning guides</Headline>{[['Prepare a website brief','List the three questions your buyers ask most. Assign each a page, a next action and a team member who will handle the enquiry. Collect approved photos and copy for those pages.',46],['Scope an online store','Prepare a sample product with variants, stock counts and delivery rules. Walk through a successful order, a failed payment and a refund before choosing a platform.',59],['Decide what to automate','Trace one recent enquiry through quotation and payment. Mark every place your team copied information between systems. Start with the most frequent repeat task.',9]].map(([t,d,i])=><section key={t}><h2>{t}</h2><p>{d}</p>{rate(i)}</section>)}<a className="btn" href="builder.html">Build your estimate</a></div>}
