@@ -1,0 +1,446 @@
+main {
+  min-height: 50vh;
+}
+.intro,
+.mast,
+.story,
+.directory,
+section.wrap,
+.studio section,
+.showcase,
+.wrap.bills,
+.studio:not(:has(> .mast)),
+.profile.wrap {
+  padding-block: var(--space);
+}
+main > section.wrap + .wrap,
+.mast + .wrap,
+.studio section,
+.wrap + .story,
+.wrap + .directory,
+.wrap + .rates,
+.intro + section.wrap {
+  border-top: 1px solid var(--border);
+}
+main > section.wrap:last-child {
+  padding-bottom: 0;
+}
+.mast,
+.story,
+.spread,
+.showcase,
+.livework {
+  display: grid;
+  grid-template-columns: 0.91fr 1.09fr;
+  gap: clamp(28px, 5vw, 80px);
+  align-items: center;
+}
+.mast p,
+.intro p,
+.story > div:first-child p {
+  font-size: clamp(17px, 1.4vw, 20px);
+  line-height: 1.6;
+  max-width: 56ch;
+}
+.mast h1,
+.home h1 {
+  letter-spacing: -0.052em;
+}
+.home h1 {
+  font-size: clamp(42px, 5vw, 72px);
+  line-height: 1.04;
+  font-weight: 700;
+}
+.home .tag {
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  letter-spacing: 0.1em;
+}
+.home .tag:before {
+  content: "";
+  height: 2px;
+  width: 28px;
+  background: currentColor;
+}
+.mast .actions {
+  margin-top: 32px;
+}
+.editorial,
+.gallery,
+.house,
+.brandpanel {
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  aspect-ratio: 1.5;
+}
+.editorial {
+  background-size: 200% 200%;
+  background-repeat: no-repeat;
+}
+.gallery .editorial {
+  width: 100%;
+  height: 100%;
+}
+.gallery .controls {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: #050526ce;
+  color: #fff;
+  border-radius: 10px;
+  font-size: 14px;
+}
+.gallery .controls button:not([data-slot]) {
+  background: transparent;
+  border: none;
+  color: white;
+  padding: 0;
+}
+.gallery .controls button:not([data-slot]):hover {
+  background: #ffffff33;
+}
+.cards,
+.directory,
+.prestige {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+.cards,
+.prestige,
+.livework,
+.sector,
+.spread,
+.pair {
+  margin-top: 32px;
+}
+.cards > *,
+.line,
+.pair,
+details {
+  border-top: 1px solid var(--border);
+  padding-block: 24px;
+}
+.cards > *,
+.entry,
+.project,
+.sector a {
+  color: var(--foreground);
+}
+.cards > *,
+.project,
+.entry {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.cards > *:has(> .btn) .btn,
+.cards > *:has(> a) a:last-child,
+.project b {
+  margin-top: auto;
+}
+.cards .tile svg,
+.project b,
+.entry b,
+.cards strong {
+  color: var(--link);
+}
+.cards .tile h3 {
+  margin: 22px 0 0;
+}
+.cards p,
+.project p,
+.entry p {
+  margin-top: 8px;
+  font-weight: 400;
+}
+.cards strong,
+.entry b {
+  font-size: 20px;
+  font-variant-numeric: tabular-nums;
+}
+.cards strong {
+  margin-bottom: 16px;
+}
+.entry .editorial,
+.entry .gallery {
+  width: 100%;
+  margin-bottom: 16px;
+}
+.entry h3 {
+  margin: 12px 0;
+}
+.entry a {
+  color: inherit;
+}
+.portfolio {
+  gap: 8px;
+}
+.portfolio .gallery {
+  margin: 0;
+}
+.story {
+  align-items: start;
+}
+.story .line:first-child {
+  border: 0;
+  padding-top: 0;
+}
+.line h3 {
+  margin-top: 0;
+}
+.line p {
+  margin-bottom: 0;
+}
+.prestige {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+.sector {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 36px;
+}
+.sector a {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 20px;
+  font-weight: 400;
+}
+.sector a:is(:hover, :focus-visible) {
+  color: var(--link);
+}
+.pair {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 248px), 1fr));
+  margin-top: 0;
+}
+.pair:has(> .entry) {
+  grid-template-columns: 1fr 1fr;
+}
+.pair h3,
+.pair p {
+  margin-top: 0;
+}
+.pair a {
+  align-self: start;
+}
+.livework {
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+  gap: 32px;
+}
+.brandpanel,
+.projectPanel {
+  background: #eff5fb;
+  color: var(--ink-800);
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 20px;
+  font-weight: 700;
+  font-size: clamp(18px, 2.4vw, 36px);
+}
+.brandpanel.bibu {
+  background: #eeeaff;
+}
+.brandpanel img {
+  max-width: 65%;
+  max-height: 42%;
+}
+.bibu img {
+  width: 14%;
+}
+.brandpanel .project-status {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+}
+.project-status {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 13px;
+  background: #eff5fb;
+  color: var(--brand-700);
+  font-weight: 600;
+}
+.project-status.published {
+  background: #eefaf6;
+  color: #06553b;
+}
+.projectPanel {
+  display: block;
+  padding: 32px;
+  border-radius: 16px;
+  font-size: 16px;
+  font-weight: 400;
+}
+.projectPanel img {
+  height: 60px;
+  max-width: 80%;
+  object-fit: contain;
+}
+.house {
+  background: #273832 url(/images/house.svg) center/cover;
+  color: white;
+  padding: 32px;
+  font-size: 32px;
+  font-weight: 700;
+}
+.house span {
+  display: block;
+  font-size: 18px;
+}
+.studio .spread {
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+.studio .switches {
+  margin-block: 24px;
+}
+.studio .switches > div {
+  padding: 12px;
+}
+.studio .pair > div:has(.quiet) {
+  display: grid;
+  justify-items: start;
+}
+details {
+  padding: 0;
+}
+summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-block: 20px;
+  font-weight: 600;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+summary:not(:has(svg)):after {
+  content: "+";
+  font-size: 20px;
+}
+details[open] summary svg,
+details[open] summary:after {
+  transform: rotate(45deg);
+}
+.systemLab {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  background: var(--muted);
+  padding: clamp(20px, 4vw, 56px);
+  border-radius: 16px;
+}
+.systemLab label,
+.systemLab .slot {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+  margin: 12px 0;
+}
+.systemLab label select {
+  width: auto;
+}
+.studio iframe {
+  margin-top: 24px;
+  border-radius: 12px;
+}
+@media (max-width: 1024px) {
+  .cards,
+  .directory,
+  .prestige {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .mast .actions {
+    gap: 12px;
+  }
+  .mast,
+  .story {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 800px) {
+  .mast,
+  .story,
+  .showcase,
+  .systemLab,
+  .studio .spread {
+    grid-template-columns: 1fr;
+  }
+  .mast .actions {
+    margin-top: 20px;
+  }
+  .mast p,
+  .intro p {
+    font-size: 17px;
+  }
+  .cards,
+  .directory,
+  .prestige,
+  .livework {
+    gap: 20px;
+  }
+  .home h1 {
+    font-size: clamp(36px, 10.6vw, 48px);
+  }
+  .home .tag {
+    font-size: 11px;
+  }
+  .story {
+    gap: 16px;
+  }
+}
+@media (max-width: 600px) {
+  .cards,
+  .directory,
+  .prestige,
+  .pair,
+  .pair:has(> .entry),
+  .livework {
+    grid-template-columns: 1fr;
+  }
+  .cards > *,
+  .pair {
+    padding-block: 16px;
+  }
+  .pair {
+    gap: 8px;
+  }
+  .cards .tile h3 {
+    margin-top: 12px;
+  }
+  .cards .tile p,
+  .cards h3,
+  .pair p,
+  .line p {
+    margin-bottom: 8px;
+  }
+  .mast .actions {
+    gap: 4px 16px;
+  }
+}
+@media (max-width: 720px) {
+  .sector {
+    grid-template-columns: 1fr;
+  }
+  .sector a {
+    font-size: 18px;
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "about": {
+    "title": "Company profile | TECHAVEN GROUP",
+    "description": "We help growing businesses attract customers and manage the work that follows. Our remote team brings website development, advertising and software into one project plan."
+  },
+  "advertising": {
+    "title": "Digital advertising | TECHAVEN GROUP",
+    "description": "Reach buyers on Google, Facebook and Instagram and track qualified enquiries."
+  },
+  "advisory": {
+    "title": "Technology advisory | TECHAVEN GROUP",
+    "description": "Plan a digital investment, review existing tools or arrange training."
+  },
+  "ai": {
+    "title": "AI integration | TECHAVEN GROUP",
+    "description": "Answer frequent questions using your approved business information."
+  },
+  "analytics": {
+    "title": "Business intelligence | TECHAVEN GROUP",
+    "description": "Identify the numbers that matter for bookings, sales and operations."
+  },
+  "audit": {
+    "title": "Website assessment | TECHAVEN GROUP",
+    "description": "Tick each task you can complete. This checklist runs in your browser."
+  },
+  "automation": {
+    "title": "Business automation | TECHAVEN GROUP",
+    "description": "Route new enquiries, prepare quotes and keep your team informed."
+  },
+  "billing-demo": {
+    "title": "Billing demonstration | TECHAVEN GROUP",
+    "description": "Try the Executive package for Cape Studio. Changes stay on this page and never affect the live ledger."
+  },
+  "builder": {
+    "title": "Custom project estimator | TECHAVEN GROUP",
+    "description": "Choose a starting point, then tap the features you need. Your estimate updates instantly."
+  },
+  "care": {
+    "title": "Website maintenance | TECHAVEN GROUP",
+    "description": "Keep your site updated with backup checks and a plain-language report."
+  },
+  "case": {
+    "title": "Campaign example | TECHAVEN GROUP",
+    "description": "A fictional electrician spends R3,000 and receives 30 enquiries. Several are outside the service area. See how the cost changes when only suitable jobs count."
+  },
+  "commerce-pro": {
+    "title": "Commerce Pro | TECHAVEN GROUP",
+    "description": "Online retail · From R49,900 · 5–7 weeks"
+  },
+  "construction": {
+    "title": "Construction | TECHAVEN GROUP",
+    "description": "Collect the suburb, build type and budget before booking a site visit."
+  },
+  "consultation": {
+    "title": "Consultation | TECHAVEN GROUP",
+    "description": "Request a 30-minute consultation. Our team will contact you to confirm a time."
+  },
+  "consulting": {
+    "title": "Technology consulting | TECHAVEN GROUP",
+    "description": "Decide which systems to keep, replace or connect."
+  },
+  "contact": {
+    "title": "Contact | TECHAVEN GROUP",
+    "description": "Remote consultations across South Africa. Send us a brief or speak to us directly on WhatsApp."
+  },
+  "demo": {
+    "title": "Contractor demo | TECHAVEN GROUP",
+    "description": "Kitchen and bathroom renovations in Cape Town. Estimate your project before arranging a site visit."
+  },
+  "ecommerce": {
+    "title": "E-commerce | TECHAVEN GROUP",
+    "description": "Take customers from product discovery to a confirmed order."
+  },
+  "engineering": {
+    "title": "Software engineering | TECHAVEN GROUP",
+    "description": "Build a customer portal, staff application or mobile product around one business process."
+  },
+  "executive": {
+    "title": "Executive | TECHAVEN GROUP",
+    "description": "Corporate presence · From R24,900 · 3–4 weeks"
+  },
+  "experiences": {
+    "title": "Digital experiences | TECHAVEN GROUP",
+    "description": "Give customers an easy way to discover, compare and purchase your services."
+  },
+  "finance": {
+    "title": "Finance | TECHAVEN GROUP",
+    "description": "Help prospective clients find the right financial service and arrange a consultation."
+  },
+  "google": {
+    "title": "Google Ads | TECHAVEN GROUP",
+    "description": "Reach people searching for your service in the areas you cover."
+  },
+  "growth-services": {
+    "title": "Digital growth | TECHAVEN GROUP",
+    "description": "Connect paid traffic to qualified enquiries and completed sales."
+  },
+  "growth": {
+    "title": "Growth+ | TECHAVEN GROUP",
+    "description": "Customer acquisition · From R39,900 · 4–6 weeks"
+  },
+  "index": {
+    "title": "Websites, advertising and software in South Africa | TECHAVEN GROUP",
+    "description": "We design websites, develop software and connect the systems your team uses to win and deliver work."
+  },
+  "industries": {
+    "title": "Industries | TECHAVEN GROUP",
+    "description": "Explore how a website, campaign or internal tool could support the way your business works in South Africa."
+  },
+  "intelligence": {
+    "title": "AI & business intelligence | TECHAVEN GROUP",
+    "description": "Connect everyday tools and bring decisions into one report."
+  },
+  "invoice-campaign": {
+    "title": "Campaign progress | Sample invoice | TECHAVEN GROUP",
+    "description": "Use the invoice number as your bank reference."
+  },
+  "invoice-store": {
+    "title": "Online store | Sample invoice | TECHAVEN GROUP",
+    "description": "Settled by EFT · 18 Dec 2026. The balance has been cleared in this example."
+  },
+  "invoice-website": {
+    "title": "Website deposit | Sample invoice | TECHAVEN GROUP",
+    "description": "Use the invoice number as your bank reference."
+  },
+  "invoices": {
+    "title": "Sample invoices | TECHAVEN GROUP",
+    "description": "Explore three fictional invoices. Review milestone charges, compare EFT and card payment previews, or save a sample as a PDF."
+  },
+  "logistics": {
+    "title": "Logistics | TECHAVEN GROUP",
+    "description": "Give dispatchers one view of active deliveries."
+  },
+  "meta": {
+    "title": "Facebook & Instagram Ads | TECHAVEN GROUP",
+    "description": "Show nearby customers what your team can deliver."
+  },
+  "mobile": {
+    "title": "Mobile app development | TECHAVEN GROUP",
+    "description": "Map your core user journey and evaluate a browser-based app against native Android and iOS options."
+  },
+  "pricing": {
+    "title": "Pricing | TECHAVEN GROUP",
+    "description": "Compare complete projects or choose an individual service. All rates are in South African rand. We confirm scope, taxes and total cost before work starts."
+  },
+  "privacy": {
+    "title": "Privacy notice | TECHAVEN GROUP",
+    "description": "The quote builder and demonstrations run in your browser."
+  },
+  "products": {
+    "title": "Products | TECHAVEN GROUP",
+    "description": "Prepare a quotation, invoice a milestone and track the outstanding balance. Explore the workflow with fictional data."
+  },
+  "professional": {
+    "title": "Professional services | TECHAVEN GROUP",
+    "description": "Turn general enquiries into structured client intake."
+  },
+  "profile": {
+    "title": "TECHAVEN GROUP | Company profile",
+    "description": "TECHAVEN GROUP | Company profile"
+  },
+  "property": {
+    "title": "Real estate | TECHAVEN GROUP",
+    "description": "Keep property enquiries attached to the right listing and agent."
+  },
+  "quote": {
+    "title": "Get a quote | TECHAVEN GROUP",
+    "description": "Select a package to see its starting price. Review your brief before sending it on WhatsApp. This page does not send your details automatically."
+  },
+  "resources": {
+    "title": "Resources | TECHAVEN GROUP",
+    "description": "Check your website, compare quotes and prepare for launch."
+  },
+  "software": {
+    "title": "Custom software | TECHAVEN GROUP",
+    "description": "Give staff and customers a shared place to manage jobs, stock and requests."
+  },
+  "solar": {
+    "title": "Solar & electrical | TECHAVEN GROUP",
+    "description": "Separate urgent repairs from planned installations."
+  },
+  "solutions": {
+    "title": "Solutions | TECHAVEN GROUP",
+    "description": "Choose a discipline or combine specialist services in a premium package."
+  },
+  "stores": {
+    "title": "E-commerce | TECHAVEN GROUP",
+    "description": "Take orders online with a catalogue, secure checkout and stock tracking."
+  },
+  "terms": {
+    "title": "Terms | TECHAVEN GROUP",
+    "description": "The written proposal confirms your project scope and takes precedence over website estimates."
+  },
+  "tourism": {
+    "title": "Tourism & hospitality | TECHAVEN GROUP",
+    "description": "Make direct booking enquiries easier on mobile."
+  },
+  "tracker": {
+    "title": "Lead tracker | TECHAVEN GROUP",
+    "description": "Select the next stage for each sample enquiry. Changes last until you refresh."
+  },
+  "training": {
+    "title": "Team training | TECHAVEN GROUP",
+    "description": "Plan a practical workshop for the people using your new tools."
+  },
+  "transformation": {
+    "title": "Digital Transformation | TECHAVEN GROUP",
+    "description": "Connected operations · From R89,900 · 8–12 weeks"
+  },
+  "websites": {
+    "title": "Website development | TECHAVEN GROUP",
+    "description": "Turn mobile visits into quote requests with a fast, editable website."
+  },
+  "work": {
+    "title": "Our work | TECHAVEN GROUP",
+    "description": "An online store for digital gift cards and subscriptions with instant delivery."
+  },
+  "studies": {
+    "title": "Live case studies | TECHAVEN GROUP",
+    "description": "Live case studies for online retail and service businesses."
+  },
+  "guides": {
+    "title": "Project planning guides | TECHAVEN GROUP",
+    "description": "Project planning guides for online retail and service businesses."
+  },
+  "systems": {
+    "title": "Business Systems | TECHAVEN GROUP",
+    "description": "Try sales, inventory and booking demos and compare ten custom business systems in rand."
+  }
+}

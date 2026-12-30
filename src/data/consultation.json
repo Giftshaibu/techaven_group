@@ -1,0 +1,59 @@
+{
+  "industry": [
+    "Construction",
+    "Real estate",
+    "Solar & electrical",
+    "Logistics",
+    "Tourism & hospitality",
+    "Professional services",
+    "Finance",
+    "E-commerce",
+    "Other"
+  ],
+  "service": [
+    "Website development",
+    "E-commerce",
+    "Digital advertising",
+    "Business automation",
+    "Custom software",
+    "Website maintenance",
+    "Google Ads",
+    "Facebook & Instagram Ads",
+    "AI integration",
+    "Mobile app development",
+    "Business intelligence",
+    "Technology consulting",
+    "Team training",
+    "Executive",
+    "Growth+",
+    "Commerce Pro",
+    "Digital Transformation",
+    "Software engineering",
+    "Digital experiences",
+    "AI & business intelligence",
+    "Digital growth",
+    "Technology advisory"
+  ],
+  "budget": [
+    "To discuss",
+    "Under R10,000",
+    "R10,000–R25,000",
+    "R25,000–R50,000",
+    "R50,000–R100,000",
+    "R100,000–R250,000",
+    "R250,000+"
+  ],
+  "timeline": [
+    "Flexible",
+    "Within a month",
+    "1–3 months",
+    "3–6 months",
+    "6 months or more"
+  ],
+  "contact": [
+    "Email",
+    "WhatsApp",
+    "Phone",
+    "Video meeting"
+  ]
+}
